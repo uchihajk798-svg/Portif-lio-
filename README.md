@@ -15,7 +15,7 @@ Hi! I'm Abraão, an aspiring web developer building practical projects while stu
 
 | Project | Description |
 | --- | --- |
-| [Rotas da Resistência — Routes of Resistance](projects/rotas-da-resistencia/README.md) | Interactive Afro-Brazilian history and culture website presented at Senac; includes an interactive map, quiz, reading mode, spoken summaries and a study notebook. |
+| [Rotas da Resistência — Routes of Resistance](projects/rotas-da-resistencia/README.md) | Interactive Afro-Brazilian history and culture website presented at Senac; includes an interactive map, quiz, reading mode, spoken summaries and a study notebook. [Live demo (Portuguese)](https://rotas-da-resitencia-de-abraao.netlify.app/) |
 | [Personal portfolio](https://github.com/uchihajk798-svg/Portif-lio-) | Personal website presenting my skills, background and projects. |
 | [Heat Transfer Map](https://github.com/uchihajk798-svg/mapa-transferencia-calor) | Educational project exploring physics and heat transfer concepts. |
 | [GBA Pocket / Unova experiment](https://github.com/uchihajk798-svg/pokemon-unova) | Experimental fan project with a browser-based GBA interface and patching tools. In development; not a finished game. |
