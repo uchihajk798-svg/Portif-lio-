@@ -4,6 +4,8 @@
 
 Rotas da Resistência is an interactive educational website about Afro-Brazilian history, cultural heritage, resistance and freedom. I developed it as part of my Systems Development studies and presented it at Senac.
 
+**[Open the live website (Portuguese)](https://rotas-da-resitencia-de-abraao.netlify.app/)**
+
 ## Project highlights
 
 - Interactive map with 12 historical and cultural territories, regional filters, guided trails and favorites.
@@ -24,4 +26,4 @@ Accessibility features are implemented in the source; formal accessibility confo
 
 Projeto educacional desenvolvido para a Mostra Cultural do Senac Mediotec sobre cultura afro-brasileira, resistência e liberdade. A experiência combina história, memória, inclusão e tecnologia, com mapa interativo, linha do tempo, personalidades, quiz, leitura e narração, além de um caderno de descobertas.
 
-Documentação baseada na versão de 22 de outubro de 2026. Esta página é um estudo de caso; a demonstração pública do site ainda não está vinculada aqui.
+Documentação baseada na versão de 22 de outubro de 2026. Esta página é um estudo de caso. [Acesse o site publicado](https://rotas-da-resitencia-de-abraao.netlify.app/).
