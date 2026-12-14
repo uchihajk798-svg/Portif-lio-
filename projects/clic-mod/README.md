@@ -4,7 +4,9 @@
 
 Clic Mod is a circular fashion project designed to connect people who want to sell, exchange or donate clothes. The project combines a marketplace concept with incentives for sustainable behavior.
 
-[Project website (Portuguese)](https://clicmod.netlify.app/)
+**[Open the interactive demo (Portuguese)](https://charming-macaron-c2c419.netlify.app/?demo=1)**
+
+[Original project website](https://clicmod.netlify.app/)
 
 ## Product experience
 
