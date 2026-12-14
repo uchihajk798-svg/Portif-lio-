@@ -1,0 +1,27 @@
+# Clic Mod | Circular Fashion Marketplace
+
+**Sustainability · Web application · Student project, 2026**
+
+Clic Mod is a circular fashion project designed to connect people who want to sell, exchange or donate clothes. The project combines a marketplace concept with incentives for sustainable behavior.
+
+[Project website (Portuguese)](https://clicmod.netlify.app/)
+
+## Product experience
+
+The project pitch and interface describe the following features:
+
+- Account registration and login.
+- Clothing listings for sale, exchange or donation.
+- Browsing, search, favorites and conversations.
+- EcoPontos, a proposed rewards system for sustainable actions.
+- A proposed business model combining a 5% sales commission, premium tools for thrift stores and partnerships.
+
+## Technology
+
+HTML, CSS and JavaScript; Netlify hosting, Firebase Authentication and Cloud Firestore are identified in the project materials.
+
+The project illustrates marketplace interface design, sustainability-focused product thinking, authentication and persistent data architecture. The implementation and current online availability have not been independently verified; the features above are documented in the project materials. The project is presented as student work, not a commercially validated business. Individual contributions are not yet documented here.
+
+## Português
+
+Clic Mod — Moda circular em um clique. Projeto de marketplace para venda, troca e doação de roupas, com sistema de recompensas EcoPontos e proposta de consumo consciente. As funcionalidades e tecnologias descritas vêm dos materiais de apresentação do projeto de outubro de 2026.
